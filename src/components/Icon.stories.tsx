@@ -1,7 +1,7 @@
 import type {Meta, StoryObj} from "@storybook/react";
 import {Icon} from "./Icon";
 
-const meta = {title: "Components/Icon", component: Icon, args: {name: "settings", size: 24}} satisfies Meta<typeof Icon>;
+const meta = {title:"Design Library/More components/Icon", component: Icon, args: {name: "settings", size: 24}} satisfies Meta<typeof Icon>;
 export default meta;
 type Story = StoryObj<typeof meta>;
 export const Default: Story = {};

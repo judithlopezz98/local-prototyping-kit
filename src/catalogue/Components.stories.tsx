@@ -1,15 +1,7 @@
-import type {Meta, StoryObj} from "@storybook/react";
 import {Catalogue} from "./Catalogue";
+import {page, catalogueParameters} from "./storyPage";
 
-const meta = {
-  title: "Design Library",
-  component: Catalogue,
-  parameters: {layout: "fullscreen", docs: {disable: true}}
-} satisfies Meta<typeof Catalogue>;
-export default meta;
-type Story = StoryObj<typeof meta>;
-const page = (initialPage: string): Story => ({render: () => <Catalogue key={initialPage} initialPage={initialPage}/>});
-export const Home = page("home");
+export default {title: "Design Library/Components", component: Catalogue, parameters: catalogueParameters};
 export const Buttons = page("buttons");
 export const Cards = page("cards");
 export const Inputs = page("inputs");
@@ -31,7 +23,3 @@ export const Symbols = page("symbols");
 export const AppBars = page("app-bars");
 export const Tabs = page("tabs");
 export const Dropdown = page("dropdown");
-export const FormValidation = page("form-validation");
-export const StatusFeedback = page("status-feedback");
-export const Navigation = page("navigation");
-export const EditableList = page("editable-list");
