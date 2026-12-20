@@ -1,5 +1,11 @@
 # Local Prototyping Kit
 
+## Live prototype
+
+[![Open Storybook](https://img.shields.io/badge/Open_Storybook-006CF6?style=for-the-badge&logo=storybook&logoColor=white)](https://judithlopezz98.github.io/local-prototyping-kit/?path=/story/design-library--home)
+
+[Open the live Storybook prototype](https://judithlopezz98.github.io/local-prototyping-kit/?path=/story/design-library--home)
+
 A visual design library inspired by the Jenkins Design Library. It includes a responsive catalogue, 21 component pages, interactive examples, code snippets and four patterns. Icons use the locally bundled Material Symbols Rounded font.
 
 This is an independent React reference implementation. It is not the official Jenkins library.
