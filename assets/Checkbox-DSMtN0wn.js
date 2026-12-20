@@ -1,0 +1,1 @@
+import{j as e}from"./jsx-runtime-DGop6S_Y.js";const t=({label:s,...o})=>e.jsxs("label",{style:{display:"flex",gap:8},children:[e.jsx("input",{type:"checkbox",...o}),s]});t.__docgenInfo={description:"",methods:[],displayName:"Checkbox",props:{label:{required:!0,tsType:{name:"string"},description:""}}};export{t as C};

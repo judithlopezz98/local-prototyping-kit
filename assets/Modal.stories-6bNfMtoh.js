@@ -1,0 +1,3 @@
+import{j as s}from"./jsx-runtime-DGop6S_Y.js";import{M as n}from"./Modal-C83zdQJz.js";import"./index-C3JiJ1qr.js";import"./Button-LU2X3BSj.js";import"./Icon-CGaGVsdX.js";const d={title:"Components/Modal",component:n},o={render:()=>s.jsx(n,{open:!0,title:"Confirm",onClose:()=>{},children:"Continue?"})};var e,r,t;o.parameters={...o.parameters,docs:{...(e=o.parameters)==null?void 0:e.docs,source:{originalSource:`{
+  render: () => <Modal open={true} title="Confirm" onClose={() => {}}>Continue?</Modal>
+}`,...(t=(r=o.parameters)==null?void 0:r.docs)==null?void 0:t.source}}};const c=["Default"];export{o as Default,c as __namedExportsOrder,d as default};

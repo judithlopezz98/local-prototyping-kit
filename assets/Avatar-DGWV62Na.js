@@ -1,0 +1,1 @@
+import{j as e}from"./jsx-runtime-DGop6S_Y.js";const r=({name:a})=>e.jsx("span",{className:"ds-avatar","aria-label":a,children:a.split(" ").map(s=>s[0]).slice(0,2).join("")});r.__docgenInfo={description:"",methods:[],displayName:"Avatar",props:{name:{required:!0,tsType:{name:"string"},description:""}}};export{r as A};

@@ -1,0 +1,1 @@
+import{j as o}from"./jsx-runtime-DGop6S_Y.js";const r=()=>o.jsx("hr",{style:{border:0,borderTop:"1px solid var(--color-border)"}});r.__docgenInfo={description:"",methods:[],displayName:"Divider"};export{r as D};

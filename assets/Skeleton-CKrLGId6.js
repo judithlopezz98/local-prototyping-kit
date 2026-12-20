@@ -1,0 +1,1 @@
+import{j as s}from"./jsx-runtime-DGop6S_Y.js";const t=({height:e=16})=>s.jsx("div",{className:"ds-skeleton",style:{height:e},"aria-hidden":"true"});t.__docgenInfo={description:"",methods:[],displayName:"Skeleton",props:{height:{required:!1,tsType:{name:"number"},description:"",defaultValue:{value:"16",computed:!1}}}};export{t as S};

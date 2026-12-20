@@ -1,0 +1,1 @@
+import{j as s}from"./jsx-runtime-DGop6S_Y.js";import{I as n}from"./Icon-CGaGVsdX.js";const a=()=>s.jsx("span",{role:"status","aria-label":"Loading",className:"ds-spinner",children:s.jsx(n,{name:"progress_activity"})});a.__docgenInfo={description:"",methods:[],displayName:"Spinner"};export{a as S};

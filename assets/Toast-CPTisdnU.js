@@ -1,0 +1,1 @@
+import{j as e}from"./jsx-runtime-DGop6S_Y.js";const t=({message:s})=>e.jsx("div",{className:"ds-alert",role:"status",children:s});t.__docgenInfo={description:"",methods:[],displayName:"Toast",props:{message:{required:!0,tsType:{name:"string"},description:""}}};export{t as T};

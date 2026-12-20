@@ -1,0 +1,1 @@
+import{j as a}from"./jsx-runtime-DGop6S_Y.js";const s=({children:e})=>a.jsx("span",{className:"ds-tag",children:e});s.__docgenInfo={description:"",methods:[],displayName:"Tag",props:{children:{required:!0,tsType:{name:"ReactReactNode",raw:"React.ReactNode"},description:""}}};export{s as T};

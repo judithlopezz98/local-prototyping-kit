@@ -1,0 +1,1 @@
+import{j as s}from"./jsx-runtime-DGop6S_Y.js";import{I as a}from"./Input-DykTSwzE.js";import{I as r}from"./Icon-CGaGVsdX.js";const o=e=>s.jsxs("span",{className:"ds-search",children:[s.jsx(r,{name:"search",size:20}),s.jsx(a,{type:"search",placeholder:"Search…",...e})]});o.__docgenInfo={description:"",methods:[],displayName:"SearchInput"};export{o as S};
