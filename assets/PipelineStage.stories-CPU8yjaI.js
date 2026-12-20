@@ -1,0 +1,3 @@
+import{j as o}from"./jsx-runtime-DGop6S_Y.js";import{P as a}from"./PipelineStage-B2Fd5ZuW.js";import"./index-C3JiJ1qr.js";import"./StatusDot-j-PeoGe7.js";const c={title:"Design Library/More components/PipelineStage",component:a},e={render:()=>o.jsx(a,{name:"Test",status:"success",duration:"2m 14s"})};var s,t,r;e.parameters={...e.parameters,docs:{...(s=e.parameters)==null?void 0:s.docs,source:{originalSource:`{
+  render: () => <PipelineStage name="Test" status="success" duration="2m 14s" />
+}`,...(r=(t=e.parameters)==null?void 0:t.docs)==null?void 0:r.source}}};const u=["Default"];export{e as Default,u as __namedExportsOrder,c as default};

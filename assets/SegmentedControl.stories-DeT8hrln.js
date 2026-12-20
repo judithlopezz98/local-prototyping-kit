@@ -1,0 +1,3 @@
+import{j as n}from"./jsx-runtime-DGop6S_Y.js";import{S as a}from"./SegmentedControl-CnLCQaHs.js";import"./index-C3JiJ1qr.js";const i={title:"Design Library/More components/SegmentedControl",component:a},e={render:()=>n.jsx(a,{items:["Day","Week"],active:"Day",onChange:()=>{}})};var r,t,o;e.parameters={...e.parameters,docs:{...(r=e.parameters)==null?void 0:r.docs,source:{originalSource:`{
+  render: () => <SegmentedControl items={["Day", "Week"]} active="Day" onChange={() => {}} />
+}`,...(o=(t=e.parameters)==null?void 0:t.docs)==null?void 0:o.source}}};const p=["Default"];export{e as Default,p as __namedExportsOrder,i as default};

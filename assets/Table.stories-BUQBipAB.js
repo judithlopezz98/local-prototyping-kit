@@ -1,3 +1,0 @@
-import{j as t}from"./jsx-runtime-DGop6S_Y.js";import{T as o}from"./Table-B1WcCQto.js";import"./index-C3JiJ1qr.js";const c={title:"Components/Table",component:o},e={render:()=>t.jsx(o,{columns:["Run","Status"],rows:[["#42","Passed"],["#41","Failed"]]})};var s,r,a;e.parameters={...e.parameters,docs:{...(s=e.parameters)==null?void 0:s.docs,source:{originalSource:`{
-  render: () => <Table columns={["Run", "Status"]} rows={[["#42", "Passed"], ["#41", "Failed"]]} />
-}`,...(a=(r=e.parameters)==null?void 0:r.docs)==null?void 0:a.source}}};const d=["Default"];export{e as Default,d as __namedExportsOrder,c as default};

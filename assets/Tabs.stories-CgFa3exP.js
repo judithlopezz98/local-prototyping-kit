@@ -1,3 +1,0 @@
-import{j as a}from"./jsx-runtime-DGop6S_Y.js";import{T as r}from"./Tabs-Bmj7pnTr.js";import"./index-C3JiJ1qr.js";const c={title:"Components/Tabs",component:r},e={render:()=>a.jsx(r,{items:["Runs","Logs","Settings"],active:"Runs",onChange:()=>{}})};var s,t,o;e.parameters={...e.parameters,docs:{...(s=e.parameters)==null?void 0:s.docs,source:{originalSource:`{
-  render: () => <Tabs items={["Runs", "Logs", "Settings"]} active="Runs" onChange={() => {}} />
-}`,...(o=(t=e.parameters)==null?void 0:t.docs)==null?void 0:o.source}}};const p=["Default"];export{e as Default,p as __namedExportsOrder,c as default};

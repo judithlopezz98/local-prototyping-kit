@@ -1,1 +1,0 @@
-import{j as e}from"./jsx-runtime-DGop6S_Y.js";const o=({label:s,...i})=>e.jsxs("label",{style:{display:"flex",gap:8},children:[e.jsx("input",{type:"radio",...i}),s]});o.__docgenInfo={description:"",methods:[],displayName:"Radio",props:{label:{required:!0,tsType:{name:"string"},description:""}}};export{o as R};

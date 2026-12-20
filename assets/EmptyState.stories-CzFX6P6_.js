@@ -1,3 +1,0 @@
-import{j as a}from"./jsx-runtime-DGop6S_Y.js";import{E as s}from"./EmptyState-BZ9wIhZH.js";import"./index-C3JiJ1qr.js";const p={title:"Components/EmptyState",component:s},t={render:()=>a.jsx(s,{title:"No runs yet",description:"Trigger your first build."})};var r,e,o;t.parameters={...t.parameters,docs:{...(r=t.parameters)==null?void 0:r.docs,source:{originalSource:`{
-  render: () => <EmptyState title="No runs yet" description="Trigger your first build." />
-}`,...(o=(e=t.parameters)==null?void 0:e.docs)==null?void 0:o.source}}};const u=["Default"];export{t as Default,u as __namedExportsOrder,p as default};

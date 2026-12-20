@@ -1,0 +1,3 @@
+import{j as r}from"./jsx-runtime-DGop6S_Y.js";import{I as a}from"./IconButton-DCoZuWqZ.js";import{I as s}from"./Icon-CGaGVsdX.js";import"./index-C3JiJ1qr.js";const u={title:"Design Library/More components/IconButton",component:a},o={render:()=>r.jsx(a,{"aria-label":"More options",children:r.jsx(s,{name:"more_horiz"})})};var e,t,n;o.parameters={...o.parameters,docs:{...(e=o.parameters)==null?void 0:e.docs,source:{originalSource:`{
+  render: () => <IconButton aria-label="More options"><Icon name="more_horiz" /></IconButton>
+}`,...(n=(t=o.parameters)==null?void 0:t.docs)==null?void 0:n.source}}};const l=["Default"];export{o as Default,l as __namedExportsOrder,u as default};

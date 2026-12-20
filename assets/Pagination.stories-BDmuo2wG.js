@@ -1,0 +1,3 @@
+import{j as n}from"./jsx-runtime-DGop6S_Y.js";import{P as t}from"./Pagination-BGkZeoBC.js";import"./index-C3JiJ1qr.js";import"./Icon-CGaGVsdX.js";const c={title:"Design Library/More components/Pagination",component:t},e={render:()=>n.jsx(t,{page:2,total:5,onChange:()=>{}})};var o,a,r;e.parameters={...e.parameters,docs:{...(o=e.parameters)==null?void 0:o.docs,source:{originalSource:`{
+  render: () => <Pagination page={2} total={5} onChange={() => {}} />
+}`,...(r=(a=e.parameters)==null?void 0:a.docs)==null?void 0:r.source}}};const g=["Default"];export{e as Default,g as __namedExportsOrder,c as default};

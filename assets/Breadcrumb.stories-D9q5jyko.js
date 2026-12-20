@@ -1,0 +1,3 @@
+import{j as m}from"./jsx-runtime-DGop6S_Y.js";import{B as t}from"./Breadcrumb-D1rZhVnS.js";import"./index-C3JiJ1qr.js";import"./Icon-CGaGVsdX.js";const c={title:"Design Library/More components/Breadcrumb",component:t},e={render:()=>m.jsx(t,{items:["Home","Pipelines","Build"]})};var r,o,s;e.parameters={...e.parameters,docs:{...(r=e.parameters)==null?void 0:r.docs,source:{originalSource:`{
+  render: () => <Breadcrumb items={["Home", "Pipelines", "Build"]} />
+}`,...(s=(o=e.parameters)==null?void 0:o.docs)==null?void 0:s.source}}};const d=["Default"];export{e as Default,d as __namedExportsOrder,c as default};

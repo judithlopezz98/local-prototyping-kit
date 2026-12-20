@@ -1,3 +1,0 @@
-import{j as r}from"./jsx-runtime-DGop6S_Y.js";import{F as n}from"./Field-DblMEUHP.js";import"./index-C3JiJ1qr.js";const m={title:"Components/Field",component:n},e={render:()=>r.jsx(n,{label:"Name",help:"Shown in runs",children:r.jsx("input",{className:"ds-input"})})};var s,t,a;e.parameters={...e.parameters,docs:{...(s=e.parameters)==null?void 0:s.docs,source:{originalSource:`{
-  render: () => <Field label="Name" help="Shown in runs"><input className="ds-input" /></Field>
-}`,...(a=(t=e.parameters)==null?void 0:t.docs)==null?void 0:a.source}}};const p=["Default"];export{e as Default,p as __namedExportsOrder,m as default};
