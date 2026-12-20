@@ -2,7 +2,7 @@
 
 ## Live prototype
 
-[![Open Storybook](https://img.shields.io/badge/Open_Storybook-006CF6?style=for-the-badge&logo=storybook&logoColor=white)](https://judithlopezz98.github.io/local-prototyping-kit/?path=/story/design-library--home)
+[![Open Storybook](https://img.shields.io/badge/Open_Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)](https://judithlopezz98.github.io/local-prototyping-kit/?path=/story/design-library--home)
 
 [Open the live Storybook prototype](https://judithlopezz98.github.io/local-prototyping-kit/?path=/story/design-library--home)
 
