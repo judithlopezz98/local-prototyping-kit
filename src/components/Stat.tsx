@@ -1,0 +1,1 @@
+export const Stat=({label,value,delta}:{label:string;value:string;delta?:string})=><div className="ds-card"><div className="ds-help">{label}</div><div style={{fontSize:28,fontWeight:700}}>{value}</div>{delta&&<div>{delta}</div>}</div>;

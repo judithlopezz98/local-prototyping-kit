@@ -1,0 +1,1 @@
+export const Table=({columns,rows}:{columns:string[];rows:React.ReactNode[][]})=><table className="ds-table"><thead><tr>{columns.map(c=><th key={c}>{c}</th>)}</tr></thead><tbody>{rows.map((r,i)=><tr key={i}>{r.map((c,j)=><td key={j}>{c}</td>)}</tr>)}</tbody></table>;

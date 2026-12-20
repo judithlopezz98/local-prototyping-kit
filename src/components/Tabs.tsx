@@ -1,0 +1,1 @@
+export const Tabs=({items,active,onChange}:{items:string[];active:string;onChange:(v:string)=>void})=><div className="ds-tabs" role="tablist">{items.map(i=><button key={i} role="tab" aria-selected={i===active} className="ds-tab" onClick={()=>onChange(i)}>{i}</button>)}</div>;

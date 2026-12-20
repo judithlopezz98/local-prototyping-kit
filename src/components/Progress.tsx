@@ -1,0 +1,1 @@
+export const Progress=({value}:{value:number})=><div className="ds-progress" role="progressbar" aria-valuenow={value} aria-valuemin={0} aria-valuemax={100}><i style={{width:`${Math.min(100,Math.max(0,value))}%`}}/></div>;

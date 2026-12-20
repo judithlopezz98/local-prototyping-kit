@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Button",
+    "path": "src/components/Button.tsx",
+    "story": "src/components/Button.stories.tsx"
+  },
+  {
+    "name": "IconButton",
+    "path": "src/components/IconButton.tsx",
+    "story": "src/components/IconButton.stories.tsx"
+  },
+  {
+    "name": "Input",
+    "path": "src/components/Input.tsx",
+    "story": "src/components/Input.stories.tsx"
+  },
+  {
+    "name": "SearchInput",
+    "path": "src/components/SearchInput.tsx",
+    "story": "src/components/SearchInput.stories.tsx"
+  },
+  {
+    "name": "Textarea",
+    "path": "src/components/Textarea.tsx",
+    "story": "src/components/Textarea.stories.tsx"
+  },
+  {
+    "name": "Select",
+    "path": "src/components/Select.tsx",
+    "story": "src/components/Select.stories.tsx"
+  },
+  {
+    "name": "Checkbox",
+    "path": "src/components/Checkbox.tsx",
+    "story": "src/components/Checkbox.stories.tsx"
+  },
+  {
+    "name": "Radio",
+    "path": "src/components/Radio.tsx",
+    "story": "src/components/Radio.stories.tsx"
+  },
+  {
+    "name": "Switch",
+    "path": "src/components/Switch.tsx",
+    "story": "src/components/Switch.stories.tsx"
+  },
+  {
+    "name": "Field",
+    "path": "src/components/Field.tsx",
+    "story": "src/components/Field.stories.tsx"
+  },
+  {
+    "name": "Badge",
+    "path": "src/components/Badge.tsx",
+    "story": "src/components/Badge.stories.tsx"
+  },
+  {
+    "name": "Tag",
+    "path": "src/components/Tag.tsx",
+    "story": "src/components/Tag.stories.tsx"
+  },
+  {
+    "name": "Avatar",
+    "path": "src/components/Avatar.tsx",
+    "story": "src/components/Avatar.stories.tsx"
+  },
+  {
+    "name": "Card",
+    "path": "src/components/Card.tsx",
+    "story": "src/components/Card.stories.tsx"
+  },
+  {
+    "name": "Alert",
+    "path": "src/components/Alert.tsx",
+    "story": "src/components/Alert.stories.tsx"
+  },
+  {
+    "name": "Toast",
+    "path": "src/components/Toast.tsx",
+    "story": "src/components/Toast.stories.tsx"
+  },
+  {
+    "name": "Tooltip",
+    "path": "src/components/Tooltip.tsx",
+    "story": "src/components/Tooltip.stories.tsx"
+  },
+  {
+    "name": "Tabs",
+    "path": "src/components/Tabs.tsx",
+    "story": "src/components/Tabs.stories.tsx"
+  },
+  {
+    "name": "Breadcrumb",
+    "path": "src/components/Breadcrumb.tsx",
+    "story": "src/components/Breadcrumb.stories.tsx"
+  },
+  {
+    "name": "Pagination",
+    "path": "src/components/Pagination.tsx",
+    "story": "src/components/Pagination.stories.tsx"
+  },
+  {
+    "name": "Table",
+    "path": "src/components/Table.tsx",
+    "story": "src/components/Table.stories.tsx"
+  },
+  {
+    "name": "Modal",
+    "path": "src/components/Modal.tsx",
+    "story": "src/components/Modal.stories.tsx"
+  },
+  {
+    "name": "Menu",
+    "path": "src/components/Menu.tsx",
+    "story": "src/components/Menu.stories.tsx"
+  },
+  {
+    "name": "Progress",
+    "path": "src/components/Progress.tsx",
+    "story": "src/components/Progress.stories.tsx"
+  },
+  {
+    "name": "Spinner",
+    "path": "src/components/Spinner.tsx",
+    "story": "src/components/Spinner.stories.tsx"
+  },
+  {
+    "name": "Skeleton",
+    "path": "src/components/Skeleton.tsx",
+    "story": "src/components/Skeleton.stories.tsx"
+  },
+  {
+    "name": "EmptyState",
+    "path": "src/components/EmptyState.tsx",
+    "story": "src/components/EmptyState.stories.tsx"
+  },
+  {
+    "name": "Stat",
+    "path": "src/components/Stat.tsx",
+    "story": "src/components/Stat.stories.tsx"
+  },
+  {
+    "name": "StatusDot",
+    "path": "src/components/StatusDot.tsx",
+    "story": "src/components/StatusDot.stories.tsx"
+  },
+  {
+    "name": "PipelineStage",
+    "path": "src/components/PipelineStage.tsx",
+    "story": "src/components/PipelineStage.stories.tsx"
+  },
+  {
+    "name": "LogViewer",
+    "path": "src/components/LogViewer.tsx",
+    "story": "src/components/LogViewer.stories.tsx"
+  },
+  {
+    "name": "SegmentedControl",
+    "path": "src/components/SegmentedControl.tsx",
+    "story": "src/components/SegmentedControl.stories.tsx"
+  },
+  {
+    "name": "Accordion",
+    "path": "src/components/Accordion.tsx",
+    "story": "src/components/Accordion.stories.tsx"
+  },
+  {
+    "name": "Divider",
+    "path": "src/components/Divider.tsx",
+    "story": "src/components/Divider.stories.tsx"
+  },
+  {
+    "name": "Link",
+    "path": "src/components/Link.tsx",
+    "story": "src/components/Link.stories.tsx"
+  }
+]

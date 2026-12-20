@@ -1,0 +1,1 @@
+export const SegmentedControl=({items,active,onChange}:{items:string[];active:string;onChange:(v:string)=>void})=><div style={{display:"inline-flex",gap:4}}>{items.map(i=><button key={i} className={`ds-btn ${i===active?"":"secondary"}`} onClick={()=>onChange(i)}>{i}</button>)}</div>;

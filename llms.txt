@@ -1,0 +1,5 @@
+# DevOps Design System Reference
+Tokens: src/tokens/tokens.json
+Components: docs/component-manifest.json
+Guidance: docs/ai-reference.md
+Rules: AGENTS.md

@@ -1,0 +1,1 @@
+export const Menu=({items,onSelect}:{items:string[];onSelect:(v:string)=>void})=><div className="ds-menu" role="menu">{items.map(i=><button key={i} role="menuitem" onClick={()=>onSelect(i)}>{i}</button>)}</div>;

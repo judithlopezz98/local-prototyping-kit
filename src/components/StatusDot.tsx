@@ -1,0 +1,1 @@
+export const StatusDot=({status}:{status:"success"|"warning"|"danger"|"neutral"})=><span className="ds-dot" style={{background:{success:"#15803d",warning:"#b45309",danger:"#dc2626",neutral:"#94a3b8"}[status]}} aria-label={status}/>;
